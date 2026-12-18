@@ -25,5 +25,5 @@ Passionate about turning raw data into clear, actionable insights through intera
 
 ### 📫 Let's Connect!
 ---
-* 💼 [LinkedIn](https://www.linkedin.com/in/hugo-vieira-213b38180/)
+* 💼 [LinkedIn](https://www.linkedin.com/in/hugo-vieira-analytics/)
 * 💬 [Discord](https://discordapp.com/users/hugo000524)
