@@ -1,6 +1,6 @@
 # Hi, I'm Hugo! 👋
 
-Information Systems student focused on **Data Analytics & Business Intelligence**, with a solid background in **Backend Development** and database structures.
+Information Systems student focused on **Data Analytics & Business Intelligence**, with a basic background in **Backend Development** and database structures.
 Passionate about turning raw data into clear, actionable insights through interactive dashboards and efficient solutions.
 
 ---
